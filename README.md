@@ -237,4 +237,4 @@ Vegas Nights is not an official Minecraft product. It is not approved by or asso
 
 ## Credits
 
-Designed by GingerFringe and friends. Built with substantial help from an AI coding assistant (Anthropic's Claude), which wrote most of the code and generated the textures, sounds and music from scripts in this repository.
+Designed by GingerFringe and friends.
