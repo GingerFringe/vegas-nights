@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "casinocraft",
+	"version": "${version}",
+	"name": "Vegas Nights",
+	"description": "${description}",
+	"authors": ["${author}"],
+	"contact": {
+		"homepage": "${repo}",
+		"sources": "${repo}",
+		"issues": "${repo}/issues"
+	},
+	"license": "LicenseRef-All-Rights-Reserved",
+	"icon": "assets/casinocraft/icon.png",
+	"environment": "*",
+	"mixins": [
+		"casinocraft.mixins.json",
+		{ "config": "casinocraft.client.mixins.json", "environment": "client" }
+	],
+	"entrypoints": {
+		"main": ["com.casinocraft.CasinoCraft"],
+		"client": ["com.casinocraft.client.CasinoCraftClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": ">=0.141.7"
+	}
+}

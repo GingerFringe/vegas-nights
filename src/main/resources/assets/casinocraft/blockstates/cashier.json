@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "casinocraft:block/cashier"
+    },
+    "facing=east": {
+      "model": "casinocraft:block/cashier",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "casinocraft:block/cashier",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "casinocraft:block/cashier",
+      "y": 270
+    }
+  }
+}

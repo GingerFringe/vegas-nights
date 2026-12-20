@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "casinocraft:block/big_six"
+    },
+    "facing=east": {
+      "model": "casinocraft:block/big_six",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "casinocraft:block/big_six",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "casinocraft:block/big_six",
+      "y": 270
+    }
+  }
+}

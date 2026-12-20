@@ -1,0 +1,150 @@
+plugins {
+	id 'net.fabricmc.fabric-loom-remap' version "${loom_version}"
+	id 'maven-publish'
+}
+
+repositories {
+	// Add repositories to retrieve artifacts from in here.
+	// You should only use this when depending on other mods because
+	// Loom adds the essential maven repositories to download Minecraft and libraries from automatically.
+	// See https://docs.gradle.org/current/userguide/declaring_repositories.html
+	// for more information about repositories.
+}
+
+loom {
+	splitEnvironmentSourceSets()
+
+	mods {
+		"casinocraft" {
+			sourceSet sourceSets.main
+			sourceSet sourceSets.client
+		}
+	}
+}
+
+dependencies {
+	// To change the versions see the gradle.properties file
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	mappings loom.officialMojangMappings()
+	modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+
+	// Fabric API. This is technically optional, but you probably want it anyway.
+	modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+
+	testImplementation "org.junit.jupiter:junit-jupiter:5.11.4"
+	testRuntimeOnly "org.junit.platform:junit-platform-launcher"
+}
+
+test {
+	useJUnitPlatform()
+}
+
+// The game math has no Minecraft dependencies, so the simulator runs on the plain compiled classes.
+tasks.register("simulate", JavaExec) {
+	group = "verification"
+	description = "Simulates every casino game and prints the measured house edge."
+	dependsOn compileJava
+	classpath = files(sourceSets.main.java.destinationDirectory)
+	mainClass = "com.casinocraft.math.sim.HouseEdgeSimulator"
+	args = [project.findProperty("rounds") ?: "2000000"]
+}
+
+// Two builds from one source tree:
+//   ./gradlew build                  -> the full mod (vegas-nights-<version>.jar)
+//   ./gradlew build -Pedition=clean  -> the clean build for upload sites with stricter content
+//                                       rules (vegas-nights-<version>-clean.jar): no cannabis
+//                                       items or dispensary, and no pole dancers.
+def clean = project.findProperty("edition") == "clean"
+def cleanFiles = [
+	"**/cannabis*", "**/weed*", "**/joint.*", "**/blunt.*", "**/bong.json", "**/bong.png",
+	"**/thc_vape_pen.*", "**/rolling_papers.*", "data/casinocraft/tags/item/buds.json",
+	"data/minecraft/tags/block/crops.json", "data/minecraft/tags/block/maintains_farmland.json",
+	"data/minecraft/tags/item/villager_plantable_seeds.json",
+	"**/lounge_dancer_*.png", "**/go_go_dancer.png", "**/budtender.png"
+]
+def cleanLang = ~/^\s*"(item|block)\.casinocraft\.(cannabis\w*|weed\w*|joint|blunt|bong|thc_vape_pen|rolling_papers)(\.desc)?".*$/
+
+base {
+	archivesName = clean ? "vegas-nights-clean" : "vegas-nights"
+}
+
+processResources {
+	def version = project.version
+	def edition = clean ? "clean" : "full"
+	def description = clean
+		? "A Las Vegas experience: furnished casinos and whole Vegas strips generate across the world, with twelve casino games, a mob boss, a bank heist, bars, clubs, hotels, shops and a back-alley black market."
+		: "A Las Vegas experience: furnished casinos and whole Vegas strips generate across the world, with twelve casino games, a mob boss, a bank heist, bars, clubs, hotels, shops, drinks, weed, vapes and a back-alley black market."
+	inputs.property "version", version
+	inputs.property "edition", edition
+	inputs.property "filters", 2 // bump when the clean filters change
+	def author = project.property("mod_author")
+	def repo = project.property("mod_repo")
+	inputs.property "author", author
+	inputs.property "repo", repo
+
+	filesMatching("fabric.mod.json") {
+		expand "version": version, "description": description, "author": author, "repo": repo
+	}
+	if (clean) {
+		exclude cleanFiles
+		filesMatching("assets/casinocraft/lang/*.json") {
+			filter { String line ->
+				if (line ==~ cleanLang || line.contains('"subtitles.casinocraft.smoke.bong"')) return null
+				line.contains('"effect.casinocraft.high"') ? line.replace('"High"', '"Mellow"') : line
+			}
+		}
+	}
+	from(layout.buildDirectory.dir("generated/edition")) 
+}
+
+def editionFile = tasks.register("editionFile") {
+	def out = layout.buildDirectory.file("generated/edition/casinocraft-edition.properties")
+	def edition = clean ? "clean" : "full"
+	inputs.property "edition", edition
+	outputs.file out
+	doLast {
+		out.get().asFile.parentFile.mkdirs()
+		out.get().asFile.text = "edition=" + edition + "\n"
+	}
+}
+processResources.dependsOn editionFile
+
+tasks.withType(JavaCompile).configureEach {
+	it.options.release = 21
+}
+
+java {
+	// Loom will automatically attach sourcesJar to a RemapSourcesJar task and to the "build" task
+	// if it is present.
+	// If you remove this line, sources will not be generated.
+	withSourcesJar()
+
+	sourceCompatibility = JavaVersion.VERSION_21
+	targetCompatibility = JavaVersion.VERSION_21
+}
+
+jar {
+	def projectName = project.name
+	inputs.property "projectName", projectName
+
+	from(files("LICENSE", "TERMS_OF_USE.md", "PRIVACY.md")) {
+		rename { String n -> n.endsWith(".md") ? n.replace(".md", "_${projectName}.md") : "${n}_$projectName" }
+	}
+}
+
+// configure the maven publication
+publishing {
+	publications {
+		create("mavenJava", MavenPublication) {
+			from components.java
+		}
+	}
+
+	// See https://docs.gradle.org/current/userguide/publishing_maven.html for information on how to set up publishing.
+	repositories {
+		// Add repositories to publish to here.
+		// Notice: This block does NOT have the same function as the block in the top level.
+		// The repositories here will be used for publishing your artifact, not for
+		// retrieving dependencies.
+	}
+}

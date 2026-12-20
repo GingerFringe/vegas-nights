@@ -1,0 +1,6 @@
+{
+  "parent": "casinocraft:item/gun",
+  "textures": {
+    "layer0": "casinocraft:item/sniper_rifle"
+  }
+}

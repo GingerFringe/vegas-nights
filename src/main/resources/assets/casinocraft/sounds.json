@@ -1,0 +1,143 @@
+{
+  "gun.pistol": {
+    "sounds": [
+      "casinocraft:gun/pistol"
+    ],
+    "subtitle": "subtitles.casinocraft.gun.pistol"
+  },
+  "gun.revolver": {
+    "sounds": [
+      "casinocraft:gun/revolver"
+    ],
+    "subtitle": "subtitles.casinocraft.gun.revolver"
+  },
+  "gun.smg": {
+    "sounds": [
+      "casinocraft:gun/smg"
+    ],
+    "subtitle": "subtitles.casinocraft.gun.smg"
+  },
+  "gun.rifle": {
+    "sounds": [
+      "casinocraft:gun/rifle"
+    ],
+    "subtitle": "subtitles.casinocraft.gun.rifle"
+  },
+  "gun.shotgun": {
+    "sounds": [
+      "casinocraft:gun/shotgun"
+    ],
+    "subtitle": "subtitles.casinocraft.gun.shotgun"
+  },
+  "gun.sniper": {
+    "sounds": [
+      "casinocraft:gun/sniper"
+    ],
+    "subtitle": "subtitles.casinocraft.gun.sniper"
+  },
+  "gun.reload": {
+    "sounds": [
+      "casinocraft:gun/reload"
+    ],
+    "subtitle": "subtitles.casinocraft.gun.reload"
+  },
+  "gun.empty": {
+    "sounds": [
+      "casinocraft:gun/empty"
+    ],
+    "subtitle": "subtitles.casinocraft.gun.empty"
+  },
+  "smoke.inhale": {
+    "sounds": [
+      "casinocraft:smoke/inhale"
+    ],
+    "subtitle": "subtitles.casinocraft.smoke.inhale"
+  },
+  "smoke.bong": {
+    "sounds": [
+      "casinocraft:smoke/bong"
+    ],
+    "subtitle": "subtitles.casinocraft.smoke.bong"
+  },
+  "item.dice": {
+    "sounds": [
+      "casinocraft:item/dice"
+    ],
+    "subtitle": "subtitles.casinocraft.item.dice"
+  },
+  "item.chips": {
+    "sounds": [
+      "casinocraft:item/chips"
+    ],
+    "subtitle": "subtitles.casinocraft.item.chips"
+  },
+  "smoke.cough": {
+    "sounds": [
+      "casinocraft:smoke/cough1",
+      "casinocraft:smoke/cough2",
+      "casinocraft:smoke/cough3"
+    ],
+    "subtitle": "subtitles.casinocraft.smoke.cough"
+  },
+  "smoke.exhale": {
+    "sounds": [
+      "casinocraft:smoke/exhale"
+    ],
+    "subtitle": "subtitles.casinocraft.smoke.exhale"
+  },
+  "smoke.lighter": {
+    "sounds": [
+      "casinocraft:smoke/lighter"
+    ],
+    "subtitle": "subtitles.casinocraft.smoke.lighter"
+  },
+  "smoke.vape": {
+    "sounds": [
+      "casinocraft:smoke/vape"
+    ],
+    "subtitle": "subtitles.casinocraft.smoke.vape"
+  },
+  "item.bottle_open": {
+    "sounds": [
+      "casinocraft:item/bottle_open"
+    ],
+    "subtitle": "subtitles.casinocraft.item.bottle_open"
+  },
+  "item.cash": {
+    "sounds": [
+      "casinocraft:item/cash"
+    ],
+    "subtitle": "subtitles.casinocraft.item.cash"
+  },
+  "misc.siren": {
+    "sounds": [
+      "casinocraft:misc/siren"
+    ],
+    "subtitle": "subtitles.casinocraft.misc.siren"
+  },
+  "music.club": {
+    "sounds": [
+      {
+        "name": "casinocraft:music/club1",
+        "stream": true,
+        "attenuation_distance": 36
+      },
+      {
+        "name": "casinocraft:music/club2",
+        "stream": true,
+        "attenuation_distance": 36
+      }
+    ],
+    "subtitle": "subtitles.casinocraft.music.club"
+  },
+  "music.lounge": {
+    "sounds": [
+      {
+        "name": "casinocraft:music/lounge",
+        "stream": true,
+        "attenuation_distance": 30
+      }
+    ],
+    "subtitle": "subtitles.casinocraft.music.lounge"
+  }
+}

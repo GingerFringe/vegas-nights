@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "casinocraft:block/video_poker"
+    },
+    "facing=east": {
+      "model": "casinocraft:block/video_poker",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "casinocraft:block/video_poker",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "casinocraft:block/video_poker",
+      "y": 270
+    }
+  }
+}

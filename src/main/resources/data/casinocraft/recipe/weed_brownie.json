@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:cocoa_beans",
+    "minecraft:wheat",
+    "minecraft:sugar",
+    "#casinocraft:buds"
+  ],
+  "result": {
+    "id": "casinocraft:weed_brownie",
+    "count": 2
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "placement": {
+    "type": "casinocraft:strip_spread",
+    "salt": 60412233,
+    "separation": 34,
+    "spacing": 48,
+    "exclusion_zone": {
+      "other_set": "minecraft:villages",
+      "chunk_count": 10
+    }
+  },
+  "structures": [
+    {
+      "structure": "casinocraft:vegas_strip",
+      "weight": 1
+    }
+  ]
+}

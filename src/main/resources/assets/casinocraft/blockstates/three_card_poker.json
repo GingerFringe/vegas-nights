@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=south": {
+      "model": "casinocraft:block/three_card_poker"
+    },
+    "facing=west": {
+      "model": "casinocraft:block/three_card_poker",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "casinocraft:block/three_card_poker",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "casinocraft:block/three_card_poker",
+      "y": 270
+    }
+  }
+}

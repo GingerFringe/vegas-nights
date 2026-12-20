@@ -1,0 +1,58 @@
+package com.casinocraft.entity;
+
+import java.util.Locale;
+
+/** The outfit (skin) of a casino NPC; each has its own original texture. */
+public enum NpcLook {
+    // Guests
+    GUEST_SUIT_NAVY(Role.GUEST), GUEST_SUIT_GREY(Role.GUEST), GUEST_RED_DRESS(Role.GUEST), GUEST_BLUE_DRESS(Role.GUEST),
+    GUEST_TOURIST(Role.GUEST), GUEST_TRACKSUIT(Role.GUEST), GUEST_GOLD_DRESS(Role.GUEST), GUEST_TUXEDO(Role.GUEST),
+    GUEST_HIGH_ROLLER(Role.GUEST), GUEST_CASUAL(Role.GUEST), GUEST_GRANDMA(Role.GUEST), GUEST_SUNHAT(Role.GUEST),
+    GUEST_RANCHER(Role.GUEST), GUEST_PROSPECTOR(Role.GUEST), GUEST_GREEN_GOWN(Role.GUEST), GUEST_LEATHER(Role.GUEST),
+    // Dealers and staff
+    DEALER_VEST(Role.DEALER), DEALER_RED_VEST(Role.DEALER), DEALER_WESTERN(Role.DEALER), DEALER_NEON(Role.DEALER),
+    BARTENDER(Role.DEALER), CASHIER(Role.DEALER), SECURITY(Role.DEALER),
+    // Performers
+    SINGER(Role.PERFORMER), SHOWGIRL(Role.PERFORMER), PIANIST(Role.PERFORMER), MAGICIAN(Role.PERFORMER),
+    FIDDLER(Role.PERFORMER), DANCER(Role.PERFORMER), SAXOPHONIST(Role.PERFORMER), MARIACHI(Role.PERFORMER),
+    // Strip crowd (added in 2.0; keep new looks at the end so saved NPCs keep their outfits)
+    CLUBBER_NEON(Role.GUEST), CLUBBER_GLITTER(Role.GUEST), CLUBBER_LEATHER(Role.GUEST), CLUBBER_SEQUIN(Role.GUEST),
+    GUEST_HAWAIIAN(Role.GUEST), GUEST_SWIMSUIT(Role.GUEST), GUEST_TRUNKS(Role.GUEST), BRIDE(Role.GUEST), GROOM(Role.GUEST),
+    GUEST_BACHELORETTE(Role.GUEST), GUEST_STONER(Role.GUEST), GUEST_BIKER(Role.GUEST),
+    // Strip staff
+    BUDTENDER(Role.DEALER), SMOKE_CLERK(Role.DEALER), BLACK_MARKET_DEALER(Role.DEALER), CHEF(Role.DEALER), CONCIERGE(Role.DEALER),
+    BELLHOP(Role.DEALER), OFFICIANT(Role.DEALER), GIFT_CLERK(Role.DEALER), BOUNCER(Role.DEALER), DJ(Role.DEALER), MIXOLOGIST(Role.DEALER),
+    VALET(Role.DEALER), LIFEGUARD(Role.DEALER),
+    // Strip performers
+    LOUNGE_DANCER_RED(Role.PERFORMER), LOUNGE_DANCER_BLACK(Role.PERFORMER), LOUNGE_DANCER_SILVER(Role.PERFORMER),
+    ROCK_CROONER(Role.PERFORMER), STATUE_PERFORMER(Role.PERFORMER), GO_GO_DANCER(Role.PERFORMER),
+    // Side street staff
+    WAITER(Role.DEALER), BARISTA(Role.DEALER), BANK_TELLER(Role.DEALER), PAWNBROKER(Role.DEALER), GAS_CLERK(Role.DEALER),
+    CAR_SALESMAN(Role.DEALER), SUSHI_CHEF(Role.DEALER), PIZZA_CHEF(Role.DEALER), TACO_VENDOR(Role.DEALER), MECHANIC(Role.DEALER),
+    // Strip life (added in 2.2)
+    BEGGAR(Role.GUEST), BUSKER(Role.PERFORMER), MIME(Role.PERFORMER), JUGGLER(Role.PERFORMER), HENCHMAN(Role.DEALER),
+    MAID(Role.DEALER), GUEST_ROBE(Role.GUEST), GUEST_HOODIE(Role.GUEST), GUEST_TANKTOP(Role.GUEST),
+    // 2.3
+    LOAN_SHARK(Role.DEALER),
+    // 2.4: the hospital, and more faces in the crowd
+    DOCTOR(Role.DEALER), NURSE(Role.DEALER), PHARMACIST(Role.DEALER), PATIENT(Role.GUEST),
+    GUEST_SUNDRESS(Role.GUEST), GUEST_JUMPSUIT(Role.GUEST), GUEST_DENIM(Role.GUEST), GUEST_PURPLE_DRESS(Role.GUEST),
+    GUEST_POLO(Role.GUEST), GUEST_BLAZER(Role.GUEST), GUEST_JERSEY(Role.GUEST), GUEST_FLANNEL(Role.GUEST);
+
+    public enum Role { GUEST, DEALER, PERFORMER }
+
+    public final Role role;
+
+    NpcLook(Role role) {
+        this.role = role;
+    }
+
+    public String textureName() {
+        return name().toLowerCase(Locale.ROOT);
+    }
+
+    public static NpcLook byIndex(int i) {
+        NpcLook[] v = values();
+        return i >= 0 && i < v.length ? v[i] : GUEST_CASUAL;
+    }
+}

@@ -1,0 +1,11 @@
+{
+  "placement": {
+    "type": "casinocraft:spawn_strip_annex"
+  },
+  "structures": [
+    {
+      "structure": "casinocraft:strip_annex",
+      "weight": 1
+    }
+  ]
+}

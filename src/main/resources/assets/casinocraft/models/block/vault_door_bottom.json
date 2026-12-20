@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "casinocraft:block/vault_door_bottom",
+    "side": "casinocraft:block/vault_door_side",
+    "top": "casinocraft:block/vault_door_side"
+  }
+}

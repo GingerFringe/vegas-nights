@@ -1,0 +1,18 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 82450619,
+    "separation": 8,
+    "spacing": 24,
+    "exclusion_zone": {
+      "other_set": "minecraft:villages",
+      "chunk_count": 6
+    }
+  },
+  "structures": [
+    {
+      "structure": "casinocraft:rundown_casino",
+      "weight": 1
+    }
+  ]
+}

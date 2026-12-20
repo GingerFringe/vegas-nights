@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=south": {
+      "model": "casinocraft:block/baccarat"
+    },
+    "facing=west": {
+      "model": "casinocraft:block/baccarat",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "casinocraft:block/baccarat",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "casinocraft:block/baccarat",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "casinocraft:block/horse_racing"
+    },
+    "facing=east": {
+      "model": "casinocraft:block/horse_racing",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "casinocraft:block/horse_racing",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "casinocraft:block/horse_racing",
+      "y": 270
+    }
+  }
+}

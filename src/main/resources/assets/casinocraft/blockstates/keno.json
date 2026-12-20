@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "casinocraft:block/keno"
+    },
+    "facing=east": {
+      "model": "casinocraft:block/keno",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "casinocraft:block/keno",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "casinocraft:block/keno",
+      "y": 270
+    }
+  }
+}

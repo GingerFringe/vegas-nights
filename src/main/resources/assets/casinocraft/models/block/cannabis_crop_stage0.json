@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/crop",
+  "textures": {
+    "crop": "casinocraft:block/cannabis_crop_stage0"
+  }
+}

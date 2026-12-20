@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "casinocraft:gilded_block",
+    "casinocraft:dance_floor",
+    "casinocraft:neon_pink",
+    "casinocraft:neon_red",
+    "casinocraft:neon_orange",
+    "casinocraft:neon_yellow",
+    "casinocraft:neon_green",
+    "casinocraft:neon_cyan",
+    "casinocraft:neon_blue",
+    "casinocraft:neon_purple",
+    "casinocraft:neon_white"
+  ]
+}

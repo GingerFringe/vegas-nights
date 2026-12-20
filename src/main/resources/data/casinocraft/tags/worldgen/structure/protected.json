@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "casinocraft:grand_casino",
+    "casinocraft:desert_neon_casino",
+    "casinocraft:saloon_casino",
+    "casinocraft:rundown_casino",
+    "casinocraft:hotel_casino",
+    "casinocraft:vegas_strip",
+    "casinocraft:strip_annex"
+  ]
+}

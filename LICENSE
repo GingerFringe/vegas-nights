@@ -1,0 +1,115 @@
+Vegas Nights (formerly CasinoCraft)
+Copyright (c) 2026 GingerFringe
+All rights reserved.
+
+This license covers the Vegas Nights mod: its source code, its compiled .jar
+files (both the full and the clean edition), and its textures, models, sounds,
+music, text and structure designs ("the Mod").
+
+The source code is published so people can read it, learn from it and report
+bugs. Publishing it does not make it open source.
+
+
+1. WHAT YOU MAY DO
+
+   a. Play. Download the Mod from an official page (listed in section 4) and
+      use it in singleplayer, on LAN, and on servers you run or join.
+
+   b. Make videos, streams, screenshots and reviews that show the Mod,
+      including monetized ones. A link to an official page is appreciated
+      but not required.
+
+   c. Include the Mod in modpacks, including modpacks distributed through
+      CurseForge, the Modrinth app, Prism Launcher, ATLauncher, Technic and
+      similar launchers, as long as you:
+        - don't change the Mod's .jar file;
+        - credit the Mod by name; and
+        - link to an official page where the launcher or modpack page allows
+          it.
+      Where a launcher downloads the Mod from CurseForge for you, you don't
+      need to bundle the file at all.
+
+   d. Run servers with the Mod, subject to section 3 and to Mojang's
+      Minecraft EULA and Usage Guidelines.
+
+   e. Change the source code and build it for your own personal use.
+      Giving your build to anyone else, including the players on your
+      server, needs the author's permission (see section 2).
+
+
+2. WHAT YOU MAY NOT DO
+
+   a. Re-upload or mirror the Mod's .jar files, or any part of the Mod, on any
+      website, download site, or file host, except as allowed in 1(c).
+
+   b. Sell the Mod, put it behind a paywall, or charge for access to it.
+      Running a paid server is covered by section 3, not by this item.
+
+   c. Distribute modified versions of the Mod, or claim the Mod or any part
+      of it as your own.
+
+   d. Copy the Mod's textures, models, sounds, music or structure designs
+      into other projects.
+
+   e. Use the Mod for real-money gambling, as described in section 3.
+
+   f. Use the Mod, its source code or its assets to train machine-learning
+      models.
+
+Ask the author for permission to do anything not allowed above.
+
+
+3. SERVERS AND REAL MONEY
+
+   Credits, chips, cash and every other item in the Mod are fictional and
+   have no real-world value. If you run a server with the Mod, you may not:
+     - sell credits, chips, cash, scratch-off tickets, or any item, rank or
+       advantage that gives or can be turned into them, for real money or for
+       anything of real-world value; or
+     - let players cash out credits, chips or winnings for real money, goods,
+       gift cards, cryptocurrency, or anything else of real-world value.
+
+   Doing either would turn the Mod's simulated games into real gambling,
+   which is illegal in many places and against Mojang's rules.
+
+
+4. OFFICIAL PAGES
+
+   The Mod's official pages are its GitHub repository and releases, at the
+   address in the Mod's fabric.mod.json ("contact" section), and its
+   CurseForge project page. Copies from anywhere else are unofficial.
+
+
+5. CONTRIBUTIONS
+
+   If you send a contribution (code, assets or text) to the official
+   repository, you grant the author a perpetual, worldwide, royalty-free
+   license to use, modify and distribute it as part of the Mod under this
+   license or any later license the author chooses.
+
+
+6. NO WARRANTY
+
+   THE MOD IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHOR OR CONTRIBUTORS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+   WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF
+   OR IN CONNECTION WITH THE MOD OR THE USE OR OTHER DEALINGS IN THE MOD,
+   INCLUDING LOSS OF WORLDS, SAVE DATA OR IN-GAME ITEMS. BACK UP YOUR WORLDS.
+
+
+7. MINECRAFT
+
+   The Mod is not an official Minecraft product and is not approved by or
+   associated with Mojang or Microsoft. Minecraft is a trademark of Mojang
+   Synergies AB. Using the Mod requires a legitimate copy of Minecraft: Java
+   Edition and is subject to the Minecraft EULA. Nothing in this license
+   grants any rights to Minecraft or to Mojang's assets.
+
+
+8. CHANGES
+
+   The author may publish a new version of this license with a new version
+   of the Mod. A version of the Mod stays under the license it was released
+   with.

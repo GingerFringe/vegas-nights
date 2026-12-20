@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "casinocraft:rolling_papers",
+    "#casinocraft:buds"
+  ],
+  "result": {
+    "id": "casinocraft:joint",
+    "count": 1
+  }
+}
