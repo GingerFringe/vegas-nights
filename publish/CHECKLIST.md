@@ -16,8 +16,8 @@ Build the full edition last if you also run the game from the IDE: both builds s
 
 ## 3. GitHub (full edition)
 
-- [ ] Push the source to your repository.
-- [ ] Create a release named `v<version>`. Attach **both** jars, and paste the version's section from `CHANGELOG.md` with this line on top: "For adults 18+. See TERMS_OF_USE.md."
+- [x] Push the source to your repository.
+- [ ] Create a release named `v<version>`. Attach **both** jars, and paste the description from `publish/GITHUB_RELEASE.md`.
 - [ ] In the repository settings, add a short description and the topics `minecraft`, `fabric`, `minecraft-mod`.
 
 ## 4. CurseForge (clean edition only)
